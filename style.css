@@ -1,0 +1,403 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* NAVBAR */
+nav{
+background:#3b2f2f;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+background:url("img/dash.jpeg") center/cover;
+height:70vh;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.btn{
+background:#c49b63;
+border:none;
+padding:10px 20px;
+color:white;
+cursor:pointer;
+}
+
+/* SECTIONS */
+section{
+padding:40px;
+text-align:center;
+}
+
+/* MENU */
+.menu-items{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+/* FORM */
+input,textarea,select{
+width:80%;
+padding:10px;
+margin:10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.menu-items{
+grid-template-columns:1fr;
+}
+nav{
+flex-direction:column;
+}
+}
+/* ORDER CONFIRM MESSAGE */
+#confirm-message{
+display:none;
+color:green;
+font-size:22px;
+margin-top:20px;
+font-weight:bold;
+}
+
+/* When checkbox is checked, show message */
+#confirm:checked ~ #confirm-message{
+display:block;
+}
+/* STEAM / FOG EFFECT */
+
+.steam{
+position:absolute;
+top:20%;
+left:50%;
+transform:translateX(-50%);
+}
+
+.steam span{
+display:block;
+position:absolute;
+width:80px;
+height:80px;
+background:rgba(255,255,255,0.4);
+border-radius:50%;
+filter:blur(20px);
+animation:steamRise 5s infinite;
+}
+
+.steam span:nth-child(1){
+left:-60px;
+animation-delay:0s;
+}
+
+.steam span:nth-child(2){
+left:0px;
+animation-delay:2s;
+}
+
+.steam span:nth-child(3){
+left:60px;
+animation-delay:4s;
+}
+
+@keyframes steamRise{
+0%{
+transform:translateY(0) scale(1);
+opacity:0;
+}
+20%{
+opacity:0.5;
+}
+100%{
+transform:translateY(-150px) scale(1.5);
+opacity:0;
+}
+}
+
+/* Make hero-content relative */
+.hero-content{
+position:relative;
+background:rgba(0,0,0,0.5);
+padding:30px;
+border-radius:10px;
+}
+ body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .about-section {
+            padding: 60px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .about-card {
+            background: white;
+            padding: 40px;
+            max-width: 800px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .highlight {
+            color: #6f4e37; /* coffee color */
+            font-weight: bold;
+        }
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f3f3f3, #eaeaea);
+}
+
+/* Section */
+.menu {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.menu h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* Container */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/* Zoom on hover */
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* Text */
+.card h3 {
+    margin: 15px 0 5px;
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 18px;
+    color: #777;
+}
+
+/* Button */
+.card button {
+    margin: 15px 0 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #6f4e37;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+.card button:hover {
+    background: #4b2e1f;
+}
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: url('coffee-bg.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Dark Overlay */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* dark overlay */
+}
+
+/* Content */
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: white;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+/* Button */
+.hero button {
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #c89b3c;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.hero button:hover {
+    background: #a67c2d;
+    transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.hero {
+    position: relative;
+    height: 100vh;
+
+    /* Put image here instead of <img> */
+    background: url("img/dash.jpeg") center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Text Content */
+.hero-content {
+    position: relative;
+    color: white;
+    text-align: center;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.hero-content button {
+    padding: 12px 30px;
+    background: #c89b3c;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+}
